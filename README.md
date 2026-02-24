@@ -1,4 +1,5 @@
 # Surgical-Planning
+Extensión propia de 3D Slicer con 2 módulos, todos enfocados en la planificación quirúrgica.
 
 **ImportFiducialCoordiantes (más simple)**
 Este módulo muestra una interfaz en 3D Slicer que permite seleccionar los fiduciales (puntos) con los que se va a trabajar y 
