@@ -1,7 +1,7 @@
 # Surgical-Planning
-Extensión propia de 3D Slicer con 2 módulos, todos enfocados en la planificación quirúrgica.
+Extensión personalizada de 3D Slicer compuesta por 2 módulos, ambos enfocados en la planificación quirúrgica de una trayectoria.
 
-**ImportFiducialCoordiantes (más simple)**
+**ImportFiducialCoordiantes (Versión simple)**
 Este módulo muestra una interfaz en 3D Slicer que permite seleccionar los fiduciales (puntos) con los que se va a trabajar y 
 exportar sus coordenadas a un archivo .csv.
 
@@ -12,7 +12,7 @@ El resultado es un archivo CSV con los datos separados por comas (formato que fa
 entornos de análisis), con el siguiente formato: F_label,X,Y,Z
 
 
-**calculateNormalAndValidRangeOrientation: (módulo más completo)**
+**calculateNormalAndValidRangeOrientation: (Versión avanzada)**
 Este modulo muestra una interfaz en 3D Slicer que permite seleccionar los fiduciales (puntos) con los que se va a trabajar, 
 ademas de indicar manualmente el angulo maximo (en grados) que se considera valido para la trayectoria de entrada del efector final.
 
